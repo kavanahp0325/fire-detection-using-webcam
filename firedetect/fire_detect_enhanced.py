@@ -1,19 +1,7 @@
 #!/usr/bin/env python3
 """
 fire_detect_enhanced.py
-
-Enhanced ready-to-run fire detection script with:
- - robust audio playback (simpleaudio / playsound / winsound fallbacks)
- - auto-generate alarm.wav if missing
- - motion verification to reduce false positives
- - snapshot saving on alert (default)
- - logging and CLI options
-
-Usage examples:
-  python fire_detect_enhanced.py --source 0 --alarm alarm.wav --snapshot
-  python fire_detect_enhanced.py --source myvideo.mp4 --alarm alarm.wav --no-display
-
-Author: ChatGPT (enhanced)
+Enhanced ready-to-run fire detection script:
 """
 import cv2
 import numpy as np
