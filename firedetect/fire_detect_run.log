@@ -1,0 +1,100 @@
+[2026-06-26 14:05:59,301] INFO: Exiting.
+[2026-06-26 14:06:38,111] INFO: Exiting.
+[2026-06-26 14:08:39,169] WARNING: ALERT: Fire detected at 2026-06-26 14:08:39 (consec=8).
+[2026-06-26 14:08:39,173] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:08:43,054] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:08:43, stopping alarm.
+[2026-06-26 14:08:43,056] INFO: Alarm stopped
+[2026-06-26 14:08:44,704] WARNING: ALERT: Fire detected at 2026-06-26 14:08:44 (consec=8).
+[2026-06-26 14:08:44,706] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:08:48,653] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:08:48, stopping alarm.
+[2026-06-26 14:08:48,657] INFO: Alarm stopped
+[2026-06-26 14:08:49,792] WARNING: ALERT: Fire detected at 2026-06-26 14:08:49 (consec=8).
+[2026-06-26 14:08:49,792] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:08:57,869] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:08:57, stopping alarm.
+[2026-06-26 14:08:57,870] INFO: Alarm stopped
+[2026-06-26 14:08:59,109] WARNING: ALERT: Fire detected at 2026-06-26 14:08:59 (consec=8).
+[2026-06-26 14:08:59,109] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:09:10,821] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:09:10, stopping alarm.
+[2026-06-26 14:09:10,825] INFO: Alarm stopped
+[2026-06-26 14:09:25,565] WARNING: ALERT: Fire detected at 2026-06-26 14:09:25 (consec=8).
+[2026-06-26 14:09:25,587] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:09:34,389] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:09:34, stopping alarm.
+[2026-06-26 14:09:34,403] INFO: Alarm stopped
+[2026-06-26 14:09:36,558] WARNING: ALERT: Fire detected at 2026-06-26 14:09:36 (consec=8).
+[2026-06-26 14:09:36,560] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:09:45,389] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:09:45, stopping alarm.
+[2026-06-26 14:09:45,391] INFO: Alarm stopped
+[2026-06-26 14:19:42,679] WARNING: ALERT: Fire detected at 2026-06-26 14:19:42 (consec=8).
+[2026-06-26 14:19:42,711] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:19:42,785] INFO: Recording clip to output\fire_clip_20260626_141942.avi (including last 5 seconds)
+[2026-06-26 14:19:43,076] INFO: Saved snapshot at 2026-06-26 14:19:43: output\fire_snapshot_20260626_141943.jpg
+[2026-06-26 14:19:53,254] INFO: Finished recording clip.
+[2026-06-26 14:19:53,586] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:19:53, stopping alarm.
+[2026-06-26 14:19:53,588] INFO: Alarm stopped
+[2026-06-26 14:28:47,797] WARNING: ALERT: Fire detected at 2026-06-26 14:28:47 (consec=8).
+[2026-06-26 14:28:47,870] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:28:47,872] INFO: Saved snapshot at 2026-06-26 14:28:47: output\fire_snapshot_20260626_142847.jpg
+[2026-06-26 14:29:26,068] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:29:26, stopping alarm.
+[2026-06-26 14:29:26,070] INFO: Alarm stopped
+[2026-06-26 14:29:56,934] WARNING: ALERT: Fire detected at 2026-06-26 14:29:56 (consec=8).
+[2026-06-26 14:29:56,936] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:29:56,948] INFO: Saved snapshot at 2026-06-26 14:29:56: output\fire_snapshot_20260626_142956.jpg
+[2026-06-26 14:30:02,817] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:30:02, stopping alarm.
+[2026-06-26 14:30:02,819] INFO: Alarm stopped
+[2026-06-26 14:31:24,600] WARNING: ALERT: Fire detected at 2026-06-26 14:31:24 (consec=8).
+[2026-06-26 14:31:24,602] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:31:24,613] INFO: Saved snapshot at 2026-06-26 14:31:24: output\fire_snapshot_20260626_143124.jpg
+[2026-06-26 14:32:10,992] WARNING: ALERT: Fire detected at 2026-06-26 14:32:10 (consec=8).
+[2026-06-26 14:32:10,994] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:32:10,996] INFO: Saved snapshot at 2026-06-26 14:32:10: output\fire_snapshot_20260626_143210.jpg
+[2026-06-26 14:32:21,442] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:32:21, stopping alarm.
+[2026-06-26 14:32:21,442] INFO: Alarm stopped
+[2026-06-26 14:32:23,427] WARNING: ALERT: Fire detected at 2026-06-26 14:32:23 (consec=8).
+[2026-06-26 14:32:23,429] INFO: Alarm started (backend=winsound)
+[2026-06-26 14:32:23,431] INFO: Saved snapshot at 2026-06-26 14:32:23: output\fire_snapshot_20260626_143223.jpg
+[2026-06-26 14:32:41,980] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:32:41, stopping alarm.
+[2026-06-26 14:32:41,980] INFO: Alarm stopped
+[2026-06-26 14:32:43,478] WARNING: ALERT: Fire detected at 2026-06-26 14:32:43 (consec=8).
+[2026-06-26 14:32:43,480] INFO: Saved snapshot at 2026-06-26 14:32:43: output\fire_snapshot_20260626_143243.jpg
+[2026-06-26 14:33:17,682] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 14:33:17, stopping alarm.
+[2026-06-26 14:33:17,682] INFO: Alarm stopped
+[2026-06-26 18:29:04,451] WARNING: ALERT: Fire detected at 2026-06-26 18:29:04 (consec=8).
+[2026-06-26 18:29:04,648] INFO: Alarm started (backend=winsound)
+[2026-06-26 18:29:04,717] INFO: Saved snapshot at 2026-06-26 18:29:04: output\fire_snapshot_20260626_182904.jpg
+[2026-06-26 18:29:09,378] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 18:29:09, stopping alarm.
+[2026-06-26 18:29:10,054] INFO: Alarm stopped
+[2026-06-26 18:29:21,260] WARNING: ALERT: Fire detected at 2026-06-26 18:29:21 (consec=8).
+[2026-06-26 18:29:22,148] INFO: Alarm started (backend=winsound)
+[2026-06-26 18:29:22,154] INFO: Saved snapshot at 2026-06-26 18:29:22: output\fire_snapshot_20260626_182922.jpg
+[2026-06-26 18:29:26,929] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 18:29:26, stopping alarm.
+[2026-06-26 18:29:27,495] INFO: Alarm stopped
+[2026-06-26 18:29:30,095] WARNING: ALERT: Fire detected at 2026-06-26 18:29:30 (consec=8).
+[2026-06-26 18:29:30,097] INFO: Alarm started (backend=winsound)
+[2026-06-26 18:29:30,098] INFO: Saved snapshot at 2026-06-26 18:29:30: output\fire_snapshot_20260626_182930.jpg
+[2026-06-26 18:29:35,082] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 18:29:35, stopping alarm.
+[2026-06-26 18:29:35,451] INFO: Alarm stopped
+[2026-06-26 18:29:57,756] WARNING: ALERT: Fire detected at 2026-06-26 18:29:57 (consec=8).
+[2026-06-26 18:29:57,758] INFO: Alarm started (backend=winsound)
+[2026-06-26 18:29:57,761] INFO: Saved snapshot at 2026-06-26 18:29:57: output\fire_snapshot_20260626_182957.jpg
+[2026-06-26 18:30:02,233] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 18:30:02, stopping alarm.
+[2026-06-26 18:30:02,235] INFO: Alarm stopped
+[2026-06-26 18:30:06,461] WARNING: ALERT: Fire detected at 2026-06-26 18:30:06 (consec=8).
+[2026-06-26 18:30:06,463] INFO: Alarm started (backend=winsound)
+[2026-06-26 18:30:06,465] INFO: Saved snapshot at 2026-06-26 18:30:06: output\fire_snapshot_20260626_183006.jpg
+[2026-06-26 18:30:17,086] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 18:30:17, stopping alarm.
+[2026-06-26 18:30:17,086] INFO: Alarm stopped
+[2026-06-26 18:30:19,798] WARNING: ALERT: Fire detected at 2026-06-26 18:30:19 (consec=8).
+[2026-06-26 18:30:19,800] INFO: Alarm started (backend=winsound)
+[2026-06-26 18:30:19,804] INFO: Saved snapshot at 2026-06-26 18:30:19: output\fire_snapshot_20260626_183019.jpg
+[2026-06-26 18:30:24,186] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 18:30:24, stopping alarm.
+[2026-06-26 18:30:24,186] INFO: Alarm stopped
+[2026-06-26 18:30:40,637] WARNING: ALERT: Fire detected at 2026-06-26 18:30:40 (consec=8).
+[2026-06-26 18:30:40,637] INFO: Alarm started (backend=winsound)
+[2026-06-26 18:30:40,639] INFO: Saved snapshot at 2026-06-26 18:30:40: output\fire_snapshot_20260626_183040.jpg
+[2026-06-26 18:30:48,236] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 18:30:48, stopping alarm.
+[2026-06-26 18:30:49,988] INFO: Alarm stopped
+[2026-06-26 18:30:57,133] WARNING: ALERT: Fire detected at 2026-06-26 18:30:57 (consec=8).
+[2026-06-26 18:30:57,133] INFO: Alarm started (backend=winsound)
+[2026-06-26 18:30:57,134] INFO: Saved snapshot at 2026-06-26 18:30:57: output\fire_snapshot_20260626_183057.jpg
+[2026-06-26 18:31:01,172] INFO: CLEARED: Fire suspicion cleared at 2026-06-26 18:31:01, stopping alarm.
+[2026-06-26 18:31:01,178] INFO: Alarm stopped
